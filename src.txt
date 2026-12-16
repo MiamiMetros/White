@@ -6,3 +6,4 @@ https://raw.githubusercontent.com/SinaM0099/Khone/refs/heads/main/txt2
 https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/ping_tested.txt
 https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt
 https://raw.githubusercontent.com/Ai123999/4Thur/refs/heads/main/4Thur_Notorgamers
+https://raw.githubusercontent.com/kooker/FreeSubsCheck/refs/heads/main/kooker.jp.txt
